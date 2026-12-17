@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MeoU Studio — Legal Center</title>
+  <meta name="description" content="Official Terms of Service, Privacy Policy, Copyright Notice, and Legal Disclaimer for MeoU Studio.">
+  <link rel="icon" href="new_icon/icon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="new_icon/icon.png">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f8fa;
+      --surface-subtle: #f1f4f8;
+      --ink: #111827;
+      --ink-secondary: #374151;
+      --ink-muted: #4b5563;
+      --border: #dfe3e8;
+      --border-strong: #c4cbd4;
+      --accent: #0f4c81;
+      --accent-soft: #eef4fa;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --max-w: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      font-size: 16px;
+      color: var(--ink);
+      background: var(--bg);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body { margin: 0; }
+
+    /* Bilingual toggle: hide inactive language completely from layout and accessibility tree */
+    html[lang="vi"] [data-lang="en"],
+    html[lang="en"] [data-lang="vi"] { display: none !important; }
+
+    a { color: var(--accent); text-underline-offset: 2px; }
+    a:hover { color: #09355c; }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--ink);
+      color: #fff;
+      padding: 0.625rem 1rem;
+      font-size: 0.875rem;
+      z-index: 100;
+    }
+    .skip-link:focus { left: 0.75rem; top: 0.75rem; }
+
+    /* Top bar */
+    .site-header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .header-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0.875rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand img {
+      display: block;
+      width: 28px;
+      height: 28px;
+      object-fit: contain;
+    }
+    .brand-name {
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.01em;
+    }
+    .brand-sep {
+      color: var(--border-strong);
+      font-weight: 400;
+      user-select: none;
+    }
+    .brand-section {
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+    }
+    .lang-group {
+      display: inline-flex;
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      overflow: hidden;
+      background: var(--bg);
+    }
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink-secondary);
+      font: inherit;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      padding: 0.375rem 0.6875rem;
+      cursor: pointer;
+      letter-spacing: 0.02em;
+    }
+    .lang-btn + .lang-btn { border-left: 1px solid var(--border); }
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .print-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      background: var(--bg);
+      color: var(--ink);
+      font: inherit;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      padding: 0.375rem 0.75rem;
+      cursor: pointer;
+    }
+    .print-btn:hover { background: var(--surface); }
+
+    /* Hero banner */
+    .legal-banner {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .banner-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 2rem 1.5rem 1.75rem;
+    }
+    .eyebrow {
+      margin: 0 0 0.375rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+    .banner-title {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+    }
+    .banner-desc {
+      margin: 0;
+      max-width: 68ch;
+      color: var(--ink-muted);
+      font-size: 0.9375rem;
+    }
+
+    /* Main 2-column layout */
+    .layout {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 3rem;
+      align-items: start;
+    }
+
+    /* Sidebar navigation */
+    .sidebar {
+      position: sticky;
+      top: 1.5rem;
+    }
+    .nav-heading {
+      margin: 0 0 0.625rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink-muted);
+    }
+    .tablist {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--border);
+    }
+    .tab-btn {
+      appearance: none;
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid var(--border);
+      border-left: 3px solid transparent;
+      padding: 0.75rem 0.875rem;
+      font: inherit;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      cursor: pointer;
+    }
+    .tab-btn:hover {
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .tab-btn[aria-selected="true"] {
+      background: var(--accent-soft);
+      border-left-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .tab-code {
+      display: block;
+      margin-top: 0.125rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--ink-muted);
+    }
+
+    .sidebar-box {
+      margin-top: 1.5rem;
+      padding: 1rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: var(--surface);
+      font-size: 0.8125rem;
+      color: var(--ink-secondary);
+    }
+    .sidebar-box h2 {
+      margin: 0 0 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+    }
+    .sidebar-box p { margin: 0.35rem 0; }
+
+    /* Document canvas */
+    .doc-panel[hidden] { display: none; }
+    .doc-panel { max-width: 72ch; }
+
+    .doc-header {
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border-strong);
+    }
+    .doc-title {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+      font-weight: 700;
+    }
+    .doc-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.5rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 0.8125rem;
+      color: var(--ink-muted);
+    }
+    .doc-meta strong { color: var(--ink-secondary); font-weight: 600; }
+    .doc-meta code {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      background: var(--surface-subtle);
+      padding: 0.125rem 0.375rem;
+      border-radius: 3px;
+      color: var(--ink);
+    }
+
+    .legal-notice {
+      margin: 0 0 1.75rem;
+      padding: 1rem 1.125rem;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      background: var(--surface);
+      font-size: 0.9375rem;
+      color: var(--ink-secondary);
+    }
+    .legal-notice strong { color: var(--ink); }
+
+    .doc-body h2 {
+      margin: 2rem 0 0.625rem;
+      padding-top: 0.25rem;
+      font-size: 1.125rem;
+      line-height: 1.35;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .doc-body h3 {
+      margin: 1.25rem 0 0.375rem;
+      font-size: 0.96875rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .doc-body p {
+      margin: 0 0 0.875rem;
+      color: var(--ink-secondary);
+    }
+    .doc-body ul, .doc-body ol {
+      margin: 0 0 1rem;
+      padding-left: 1.375rem;
+      color: var(--ink-secondary);
+    }
+    .doc-body li { margin-bottom: 0.4375rem; }
+    .doc-body li strong { color: var(--ink); }
+
+    .clause-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0 1.25rem;
+      font-size: 0.875rem;
+    }
+    .clause-table th, .clause-table td {
+      border: 1px solid var(--border);
+      padding: 0.625rem 0.75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    .clause-table th {
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .clause-table td { color: var(--ink-secondary); }
+
+    .formal-caps {
+      font-size: 0.875rem;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.8125rem;
+      color: var(--ink-muted);
+    }
+    .footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+    }
+    .footer-links a {
+      color: var(--ink-muted);
+      text-decoration: none;
+    }
+    .footer-links a:hover {
+      color: var(--ink);
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 820px) {
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+        padding-top: 1.25rem;
+      }
+      .sidebar { position: static; }
+      .tablist {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.375rem;
+        border-top: 0;
+      }
+      .tab-btn {
+        width: auto;
+        flex: 1 1 180px;
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        padding: 0.625rem 0.75rem;
+      }
+      .tab-btn[aria-selected="true"] {
+        border-color: var(--accent);
+        border-left-width: 3px;
+      }
+      .sidebar-box { display: none; }
+    }
+
+    /* Print / Save PDF */
+    @media print {
+      .skip-link, .header-controls, .sidebar, .footer-links { display: none !important; }
+      .site-header, .legal-banner, .site-footer {
+        background: #fff;
+        border-color: #bbb;
+      }
+      .banner-inner { padding: 0.75rem 0; }
+      .header-inner { padding: 0.5rem 0; }
+      .layout {
+        display: block;
+        padding: 1rem 0;
+      }
+      .doc-panel { max-width: 100%; }
+      .doc-body h2, .doc-body h3 { break-after: avoid; }
+      .legal-notice, .clause-table { break-inside: avoid; }
+      a { color: #000; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">
+    <span data-lang="vi">Chuyển tới nội dung chính</span>
+    <span data-lang="en">Skip to main content</span>
+  </a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#terms">
+        <img src="new_icon/icon.png" alt="MeoU Studio" width="28" height="28">
+        <span class="brand-name">MeoU Studio</span>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-section" data-lang="vi">Pháp lý</span>
+        <span class="brand-section" data-lang="en">Legal</span>
+      </a>
+
+      <div class="header-controls">
+        <div class="lang-group" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="vi" aria-pressed="false">VI</button>
+        </div>
+        <button type="button" class="print-btn" id="print-btn">
+          <span data-lang="vi">In / Lưu PDF</span>
+          <span data-lang="en">Print / PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="legal-banner" aria-labelledby="banner-heading">
+    <div class="banner-inner">
+      <p class="eyebrow" data-lang="vi">Trung tâm Pháp lý &amp; Tuân thủ</p>
+      <p class="eyebrow" data-lang="en">Legal &amp; Compliance Center</p>
+      <h1 class="banner-title" id="banner-heading">
+        <span data-lang="vi">Điều khoản, Quyền riêng tư &amp; Tuyên bố Pháp lý</span>
+        <span data-lang="en">Terms, Privacy &amp; Legal Notices</span>
+      </h1>
+      <p class="banner-desc" data-lang="vi">
+        Các văn bản pháp lý chính thức điều chỉnh việc tải xuống, cài đặt, truy cập và sử dụng các ứng dụng phần mềm, trang web và dịch vụ liên quan do MeoU Studio phát hành.
+      </p>
+      <p class="banner-desc" data-lang="en">
+        Official legal documents governing the download, installation, access, and use of software applications, websites, and related services published by MeoU Studio.
+      </p>
+    </div>
+  </section>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <p class="nav-heading" id="tablist-label">
+        <span data-lang="vi">Danh mục văn bản</span>
+        <span data-lang="en">Legal Documents</span>
+      </p>
+      <div class="tablist" role="tablist" aria-labelledby="tablist-label">
+        <button type="button" class="tab-btn" role="tab" id="tab-terms" aria-controls="panel-terms" aria-selected="true" tabindex="0" data-tab="terms">
+          <span data-lang="vi">Điều khoản sử dụng</span>
+          <span data-lang="en">Terms of Service</span>
+          <span class="tab-code">MEOU-TOS-1.0</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" id="tab-privacy" aria-controls="panel-privacy" aria-selected="false" tabindex="-1" data-tab="privacy">
+          <span data-lang="vi">Chính sách quyền riêng tư</span>
+          <span data-lang="en">Privacy Policy</span>
+          <span class="tab-code">MEOU-PP-1.0</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" id="tab-copyright" aria-controls="panel-copyright" aria-selected="false" tabindex="-1" data-tab="copyright">
+          <span data-lang="vi">Bản quyền &amp; Sở hữu trí tuệ</span>
+          <span data-lang="en">Copyright &amp; IP Notice</span>
+          <span class="tab-code">MEOU-IP-1.0</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" id="tab-disclaimer" aria-controls="panel-disclaimer" aria-selected="false" tabindex="-1" data-tab="disclaimer">
+          <span data-lang="vi">Từ chối trách nhiệm</span>
+          <span data-lang="en">Legal Disclaimer</span>
+          <span class="tab-code">MEOU-DISC-1.0</span>
+        </button>
+      </div>
+
+      <div class="sidebar-box">
+        <h2 data-lang="vi">Liên hệ pháp lý</h2>
+        <h2 data-lang="en">Legal Inquiries</h2>
+        <p><strong data-field="entity">MeoU Studio</strong></p>
+        <p>
+          <span data-lang="vi">Email:</span>
+          <span data-lang="en">Email:</span>
+          <a data-field="email" href="mailto:legal@meoustudio.com">legal@meoustudio.com</a>
+        </p>
+        <p data-field="address">QTSC Building 1, QTSC, Trung My Tay Ward, Ho Chi Minh City, Vietnam</p>
+      </div>
+    </aside>
+
+    <main id="main-content">
+      <!-- ===================== TAB 1: TERMS OF SERVICE ===================== -->
+      <article class="doc-panel" role="tabpanel" id="panel-terms" aria-labelledby="tab-terms">
+        <div data-lang="vi">
+          <header class="doc-header">
+            <h2 class="doc-title">Điều khoản và Điều kiện Sử dụng Dịch vụ</h2>
+            <ul class="doc-meta">
+              <li><strong>Mã văn bản:</strong> <code>MEOU-TOS-1.0</code></li>
+              <li><strong>Hiệu lực từ:</strong> <span data-field="effectiveDateVi">01/04/2026</span></li>
+              <li><strong>Phiên bản:</strong> <span data-field="version">1.0</span></li>
+            </ul>
+          </header>
+
+          <div class="legal-notice">
+            <strong>Thông báo ràng buộc pháp lý:</strong> Bằng việc tải xuống, cài đặt, truy cập hoặc sử dụng bất kỳ ứng dụng phần mềm, trang web, tài liệu hay dịch vụ nào của MeoU Studio ("Dịch vụ"), bạn xác nhận đã đọc, hiểu và đồng ý bị ràng buộc bởi các Điều khoản này cùng <a href="#privacy">Chính sách quyền riêng tư</a> và <a href="#disclaimer">Tuyên bố từ chối trách nhiệm</a>. Nếu bạn không đồng ý, vui lòng không cài đặt hoặc ngừng sử dụng Dịch vụ ngay lập tức.
+          </div>
+
+          <div class="doc-body">
+            <h2>1. Phạm vi áp dụng và Tư cách người dùng</h2>
+            <p>1.1. Điều khoản này là thỏa thuận pháp lý giữa bạn ("Người dùng") và <span data-field="entity">MeoU Studio</span> ("chúng tôi") đối với mọi phần mềm máy tính, ứng dụng di động, công cụ web, bản cập nhật và tài liệu đi kèm do chúng tôi phát hành.</p>
+            <p>1.2. Bạn cam đoan rằng bạn có đủ năng lực hành vi dân sự theo quy định pháp luật tại nơi cư trú để giao kết thỏa thuận này, hoặc đã có sự đồng ý và giám sát hợp pháp của cha mẹ hay người giám hộ. Nếu bạn sử dụng Dịch vụ nhân danh một tổ chức, bạn xác nhận có đủ thẩm quyền ràng buộc tổ chức đó với Điều khoản này.</p>
+
+            <h2>2. Cấp phép sử dụng phần mềm</h2>
+            <p>2.1. Với điều kiện bạn tuân thủ đầy đủ Điều khoản này, MeoU Studio cấp cho bạn giấy phép có giới hạn, không độc quyền, không thể chuyển nhượng, không thể cấp phép lại và có thể thu hồi để cài đặt và sử dụng ứng dụng trên thiết bị thuộc quyền sở hữu hoặc kiểm soát hợp pháp của bạn cho mục đích cá nhân hoặc mục đích nội bộ hợp lệ được nêu rõ trong từng sản phẩm.</p>
+            <p>2.2. Ứng dụng được <strong>cấp phép sử dụng, không phải bán đứt</strong>. Mọi quyền không được cấp rõ ràng trong văn bản này đều thuộc quyền bảo lưu của MeoU Studio.</p>
+
+            <h2>3. Hành vi bị nghiêm cấm</h2>
+            <p>Khi sử dụng Dịch vụ, bạn không được phép trực tiếp hoặc thông qua bên thứ ba thực hiện các hành vi sau:</p>
+            <ul>
+              <li>Dịch ngược (reverse engineer), biên dịch ngược (decompile), tháo rời mã nguồn (disassemble) hoặc cố gắng trích xuất mã nguồn ứng dụng, trừ trường hợp và phạm vi tối thiểu được pháp luật bắt buộc cho phép.</li>
+              <li>Sao chép, phân phối lại, cho thuê, cho mượn, bán lại, đóng gói lại hoặc khai thác thương mại trái phép bất kỳ phần nào của ứng dụng khi chưa có chấp thuận bằng văn bản từ MeoU Studio.</li>
+              <li>Vô hiệu hóa, vượt qua hoặc can thiệp vào cơ chế bảo mật, kiểm soát bản quyền, giới hạn sử dụng hoặc tính toàn vẹn kỹ thuật của phần mềm.</li>
+              <li>Xóa, che khuất hoặc sửa đổi thông báo bản quyền, nhãn hiệu hay ghi nhận nguồn gốc trong ứng dụng.</li>
+              <li>Sử dụng Dịch vụ để vi phạm pháp luật, phát tán mã độc, xâm phạm quyền riêng tư hoặc quyền sở hữu trí tuệ của bên thứ ba.</li>
+            </ul>
+
+            <h2>4. Giao dịch, Thanh toán và Nền tảng phân phối bên thứ ba</h2>
+            <p>4.1. Nếu ứng dụng hoặc tính năng trả phí được phân phối thông qua nền tảng bên thứ ba (như Apple App Store, Google Play, Microsoft Store hoặc cổng thanh toán độc lập), việc thanh toán, gia hạn, hủy đăng ký, xuất hóa đơn và hoàn tiền sẽ tuân theo cả điều khoản của nền tảng đó lẫn quy định pháp luật về bảo vệ người tiêu dùng hiện hành.</p>
+            <p>4.2. MeoU Studio có quyền điều chỉnh mức giá hoặc gói dịch vụ trong tương lai với thông báo trước hợp lý. Thay đổi giá không áp dụng hồi tố cho chu kỳ đã thanh toán.</p>
+
+            <h2>5. Cập nhật, Thay đổi và Ngừng cung cấp Dịch vụ</h2>
+            <p>5.1. Chúng tôi có thể phát hành bản vá lỗi, bản cập nhật bảo mật hoặc thay đổi tính năng theo thời gian. Một số bản cập nhật có thể là bắt buộc để duy trì an toàn thông tin hoặc khả năng tương thích hệ điều hành.</p>
+            <p>5.2. MeoU Studio bảo lưu quyền sửa đổi, tạm ngừng hoặc ngừng cung cấp một phần hay toàn bộ Dịch vụ vì lý do kỹ thuật, vận hành hoặc pháp lý, và sẽ nỗ lực thông báo trước một khoảng thời gian hợp lý khi khả thi.</p>
+
+            <h2>6. Đình chỉ và Chấm dứt</h2>
+            <p>6.1. Bạn có thể chấm dứt sử dụng Dịch vụ bất cứ lúc nào bằng cách gỡ cài đặt ứng dụng và ngừng truy cập.</p>
+            <p>6.2. MeoU Studio có quyền đình chỉ hoặc chấm dứt giấy phép sử dụng của bạn ngay lập tức nếu bạn vi phạm nghiêm trọng Điều khoản này, gây rủi ro bảo mật hoặc theo yêu cầu hợp pháp của cơ quan có thẩm quyền.</p>
+            <p>6.3. Khi chấm dứt, mọi quyền sử dụng được cấp cho bạn sẽ chấm dứt ngay lập tức; tuy nhiên các điều khoản về Sở hữu trí tuệ, Từ chối trách nhiệm, Giới hạn trách nhiệm, Bồi thường và Luật điều chỉnh vẫn tiếp tục có hiệu lực.</p>
+
+            <h2>7. Bồi thường</h2>
+            <p>Trong phạm vi pháp luật cho phép, bạn đồng ý bồi thường và giữ cho MeoU Studio cùng các thành viên, cộng sự liên quan không bị thiệt hại trước các khiếu nại, tổn thất và chi phí pháp lý hợp lý phát sinh trực tiếp từ việc bạn vi phạm Điều khoản này hoặc sử dụng Dịch vụ trái pháp luật.</p>
+
+            <h2>8. Luật điều chỉnh và Giải quyết tranh chấp</h2>
+            <p>8.1. Điều khoản này được giải thích và điều chỉnh theo <span data-field="jurisdictionVi">pháp luật nước Cộng hòa Xã hội Chủ nghĩa Việt Nam</span>, không áp dụng các nguyên tắc xung đột pháp luật.</p>
+            <p>8.2. Mọi tranh chấp phát sinh trước hết sẽ được các bên thương lượng thiện chí trong thời hạn 30 ngày kể từ ngày nhận được thông báo bằng văn bản qua email pháp lý. Nếu thương lượng không thành, tranh chấp sẽ được giải quyết tại tòa án có thẩm quyền theo quy định pháp luật áp dụng.</p>
+            <p>8.3. Nếu bất kỳ điều khoản nào bị cơ quan có thẩm quyền tuyên vô hiệu, các điều khoản còn lại vẫn giữ nguyên hiệu lực thi hành. Thỏa thuận này cùng các văn bản được dẫn chiếu cấu thành toàn bộ thỏa thuận giữa hai bên.</p>
+
+            <h2>9. Sửa đổi Điều khoản và Liên hệ</h2>
+            <p>Chúng tôi có thể cập nhật Điều khoản này khi cần thiết và sẽ ghi rõ ngày hiệu lực mới ở đầu trang. Việc bạn tiếp tục sử dụng Dịch vụ sau ngày điều khoản sửa đổi có hiệu lực đồng nghĩa với việc bạn chấp nhận phiên bản cập nhật.</p>
+            <p>Mọi thông báo pháp lý vui lòng gửi về: <a data-field="email" href="mailto:legal@meoustudio.com">legal@meoustudio.com</a>.</p>
+          </div>
+        </div>
+
+        <div data-lang="en">
+          <header class="doc-header">
+            <h2 class="doc-title">Terms and Conditions of Service</h2>
+            <ul class="doc-meta">
+              <li><strong>Document ID:</strong> <code>MEOU-TOS-1.0</code></li>
+              <li><strong>Effective Date:</strong> <span data-field="effectiveDateEn">April 1, 2026</span></li>
+              <li><strong>Version:</strong> <span data-field="version">1.0</span></li>
+            </ul>
+          </header>
+
+          <div class="legal-notice">
+            <strong>Legally Binding Notice:</strong> By downloading, installing, accessing, or using any software application, website, documentation, or related service provided by MeoU Studio ("Services"), you confirm that you have read, understood, and agree to be bound by these Terms, together with our <a href="#privacy">Privacy Policy</a> and <a href="#disclaimer">Legal Disclaimer</a>. If you do not agree, do not install or immediately cease using the Services.
+          </div>
+
+          <div class="doc-body">
+            <h2>1. Scope and Eligibility</h2>
+            <p>1.1. These Terms constitute a legally binding agreement between you ("User") and <span data-field="entity">MeoU Studio</span> ("we", "us") governing all desktop applications, mobile applications, web tools, updates, and accompanying documentation published by us.</p>
+            <p>1.2. You represent that you have full legal capacity under the laws of your jurisdiction to enter into this agreement, or that you have obtained verifiable consent and supervision from a parent or legal guardian. If you use the Services on behalf of an organization, you represent that you have authority to bind that organization to these Terms.</p>
+
+            <h2>2. Software License Grant</h2>
+            <p>2.1. Subject to your strict compliance with these Terms, MeoU Studio grants you a limited, non-exclusive, non-transferable, non-sublicensable, and revocable license to install and use the application on devices you own or lawfully control for personal or authorized internal use as described for the specific product.</p>
+            <p>2.2. All applications are <strong>licensed, not sold</strong>. MeoU Studio reserves all rights not expressly granted under these Terms.</p>
+
+            <h2>3. Prohibited Conduct</h2>
+            <p>You agree not to, and not to permit any third party to:</p>
+            <ul>
+              <li>Reverse engineer, decompile, disassemble, or otherwise attempt to derive source code from any application, except strictly to the extent expressly permitted by mandatory applicable law.</li>
+              <li>Copy, redistribute, rent, lease, lend, resell, repackage, or commercially exploit any portion of the Services without prior written authorization from MeoU Studio.</li>
+              <li>Circumvent, disable, or tamper with security features, licensing controls, usage limits, or technical integrity safeguards.</li>
+              <li>Remove, obscure, or alter any copyright, trademark, or proprietary attribution notices embedded in the Services.</li>
+              <li>Use the Services in violation of applicable laws, to distribute malware, or to infringe the privacy or intellectual property rights of any third party.</li>
+            </ul>
+
+            <h2>4. Purchases, Billing, and Third-Party Platforms</h2>
+            <p>4.1. Where paid applications, licenses, or subscriptions are distributed through third-party platforms (such as the Apple App Store, Google Play, Microsoft Store, or independent payment processors), billing, renewals, cancellations, invoicing, and refunds are governed by both that platform's terms and mandatory consumer protection laws.</p>
+            <p>4.2. MeoU Studio reserves the right to modify pricing or service tiers prospectively with reasonable prior notice. Price changes do not apply retroactively to billing periods already paid.</p>
+
+            <h2>5. Updates, Modifications, and Discontinuation</h2>
+            <p>5.1. We may release bug fixes, security patches, or feature revisions from time to time. Certain updates may be required to preserve security or operating system compatibility.</p>
+            <p>5.2. MeoU Studio reserves the right to modify, suspend, or discontinue any part or all of the Services for technical, operational, or legal reasons, with reasonable advance notice where practicable.</p>
+
+            <h2>6. Suspension and Termination</h2>
+            <p>6.1. You may terminate your use of the Services at any time by uninstalling the application and ceasing access.</p>
+            <p>6.2. MeoU Studio may immediately suspend or terminate your license if you materially breach these Terms, pose a security risk, or where required by lawful regulatory or judicial order.</p>
+            <p>6.3. Upon termination, all licensed rights cease immediately. Provisions relating to Intellectual Property, Disclaimers, Limitation of Liability, Indemnification, and Governing Law survive termination.</p>
+
+            <h2>7. Indemnification</h2>
+            <p>To the maximum extent permitted by applicable law, you agree to indemnify and hold harmless MeoU Studio and its contributors from claims, losses, and reasonable legal costs arising directly from your breach of these Terms or unlawful use of the Services.</p>
+
+            <h2>8. Governing Law and Dispute Resolution</h2>
+            <p>8.1. These Terms are governed by and construed in accordance with <span data-field="jurisdictionEn">the laws of the Socialist Republic of Vietnam</span>, without regard to conflict-of-law principles.</p>
+            <p>8.2. Any dispute shall first be addressed through good-faith written negotiation for 30 days following receipt of notice at our legal contact email. Failing resolution, disputes shall be submitted to the competent courts under applicable governing law.</p>
+            <p>8.3. If any provision is held invalid or unenforceable, the remaining provisions remain in full force and effect. These Terms and the documents referenced herein constitute the entire agreement between the parties.</p>
+
+            <h2>9. Amendments and Contact</h2>
+            <p>We may revise these Terms from time to time by publishing an updated Effective Date at the top of this document. Continued use of the Services after the effective date constitutes acceptance of the revised Terms.</p>
+            <p>Official legal notices may be directed to: <a data-field="email" href="mailto:legal@meoustudio.com">legal@meoustudio.com</a>.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===================== TAB 2: PRIVACY POLICY ===================== -->
+      <article class="doc-panel" role="tabpanel" id="panel-privacy" aria-labelledby="tab-privacy">
+        <div data-lang="vi">
+          <header class="doc-header">
+            <h2 class="doc-title">Chính sách Quyền riêng tư</h2>
+            <ul class="doc-meta">
+              <li><strong>Mã văn bản:</strong> <code>MEOU-PP-1.0</code></li>
+              <li><strong>Hiệu lực từ:</strong> <span data-field="effectiveDateVi">01/04/2026</span></li>
+              <li><strong>Phiên bản:</strong> <span data-field="version">1.0</span></li>
+            </ul>
+          </header>
+
+          <div class="legal-notice">
+            <strong>Cam kết cốt lõi:</strong> MeoU Studio tuân thủ nguyên tắc <strong>tối thiểu hóa dữ liệu</strong>. Chúng tôi chỉ xử lý những thông tin thật sự cần thiết để vận hành ứng dụng và hỗ trợ người dùng. <strong>MeoU Studio không bán dữ liệu cá nhân của bạn cho bất kỳ bên thứ ba nào.</strong>
+          </div>
+
+          <div class="doc-body">
+            <h2>1. Phạm vi áp dụng</h2>
+            <p>Chính sách này giải thích cách <span data-field="entity">MeoU Studio</span> thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu khi bạn tải xuống, cài đặt hoặc sử dụng các ứng dụng phần mềm và trang web thuộc quyền quản lý của chúng tôi.</p>
+
+            <h2>2. Các nhóm dữ liệu có thể được xử lý</h2>
+            <table class="clause-table">
+              <thead>
+                <tr>
+                  <th>Nhóm dữ liệu</th>
+                  <th>Mô tả &amp; Phạm vi xử lý</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Dữ liệu lưu cục bộ trên thiết bị</strong></td>
+                  <td>Tệp tin, dự án, thiết lập cá nhân do bạn tạo trong ứng dụng được lưu trực tiếp trên thiết bị của bạn và không tự động gửi về máy chủ của MeoU Studio, trừ khi bạn chủ động bật tính năng đồng bộ hoặc chia sẻ (nếu có).</td>
+                </tr>
+                <tr>
+                  <td><strong>Thông tin bạn chủ động gửi</strong></td>
+                  <td>Địa chỉ email, nội dung yêu cầu hỗ trợ kỹ thuật, báo lỗi hoặc liên hệ pháp lý khi bạn trực tiếp gửi cho chúng tôi.</td>
+                </tr>
+                <tr>
+                  <td><strong>Dữ liệu kỹ thuật &amp; chẩn đoán</strong></td>
+                  <td>Phiên bản ứng dụng, hệ điều hành, nhật ký sự cố (crash logs) ở mức tối thiểu nhằm khắc phục lỗi và duy trì tính ổn định (nếu tính năng chẩn đoán được áp dụng hoặc được bạn cho phép).</td>
+                </tr>
+                <tr>
+                  <td><strong>Dữ liệu thanh toán</strong></td>
+                  <td>Được xử lý trực tiếp bởi nền tảng phân phối ứng dụng hoặc cổng thanh toán độc lập (Apple, Google, đối tác thanh toán). MeoU Studio không thu thập hay lưu trữ số thẻ thanh toán đầy đủ của bạn.</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <h2>3. Mục đích xử lý dữ liệu</h2>
+            <ul>
+              <li>Cung cấp, duy trì và đảm bảo tính năng cốt lõi của ứng dụng hoạt động chính xác.</li>
+              <li>Phát hiện, chẩn đoán sự cố kỹ thuật, ngăn chặn hành vi lạm dụng và bảo vệ an toàn hệ thống.</li>
+              <li>Phản hồi yêu cầu hỗ trợ, khiếu nại hoặc thông báo pháp lý từ bạn.</li>
+              <li>Thực hiện nghĩa vụ tuân thủ theo yêu cầu hợp pháp của pháp luật hiện hành.</li>
+            </ul>
+
+            <h2>4. Chia sẻ dữ liệu với bên thứ ba</h2>
+            <p>Chúng tôi không chia sẻ dữ liệu cá nhân của bạn trừ các trường hợp cụ thể sau:</p>
+            <ul>
+              <li><strong>Nhà cung cấp hạ tầng thiết yếu:</strong> Đối tác lưu trữ, phân phối ứng dụng hoặc xử lý thanh toán chỉ trong phạm vi cần thiết để vận hành dịch vụ và chịu nghĩa vụ bảo mật tương ứng.</li>
+              <li><strong>Yêu cầu pháp lý bắt buộc:</strong> Khi có yêu cầu hợp lệ bằng văn bản từ cơ quan nhà nước hoặc tòa án có thẩm quyền.</li>
+              <li><strong>Theo sự đồng ý của bạn:</strong> Khi bạn trực tiếp yêu cầu hoặc chấp thuận rõ ràng trước khi chia sẻ.</li>
+            </ul>
+
+            <h2>5. Thời gian lưu trữ và Bảo mật</h2>
+            <p>5.1. Dữ liệu cá nhân (như email hỗ trợ hoặc hồ sơ liên hệ pháp lý) chỉ được lưu trữ trong thời gian cần thiết để hoàn tất mục đích xử lý hoặc đáp ứng thời hạn lưu trữ bắt buộc theo quy định pháp luật.</p>
+            <p>5.2. Chúng tôi áp dụng các biện pháp kỹ thuật và tổ chức hợp lý nhằm bảo vệ dữ liệu khỏi truy cập trái phép, mất mát hoặc tiết lộ ngoài ý muốn. Tuy nhiên, không có phương thức truyền tải hay lưu trữ điện tử nào bảo đảm an toàn tuyệt đối 100%.</p>
+
+            <h2>6. Quyền của bạn đối với dữ liệu cá nhân</h2>
+            <p>Tùy theo quy định pháp luật bảo vệ dữ liệu cá nhân hiện hành tại nơi bạn cư trú, bạn có quyền yêu cầu truy cập, chỉnh sửa, cập nhật, xóa dữ liệu cá nhân của mình hoặc rút lại sự đồng ý đã cấp trước đó. Để thực hiện quyền này, vui lòng gửi yêu cầu tới <a data-field="email" href="mailto:legal@meoustudio.com">legal@meoustudio.com</a>; chúng tôi sẽ xác minh và phản hồi trong thời hạn hợp lý (tối đa 30 ngày trừ trường hợp pháp luật quy định ngắn hơn).</p>
+
+            <h2>7. Quyền riêng tư của trẻ em</h2>
+            <p>Dịch vụ của MeoU Studio không chủ đích hướng đến trẻ em dưới độ tuổi tối thiểu theo quy định pháp luật mà không có sự đồng ý của cha mẹ hoặc người giám hộ. Nếu chúng tôi phát hiện đã vô tình thu thập dữ liệu cá nhân của trẻ em trái quy định, dữ liệu đó sẽ được xóa kịp thời.</p>
+
+            <h2>8. Cập nhật chính sách</h2>
+            <p>Chính sách này có thể được điều chỉnh khi sản phẩm hoặc quy định pháp luật thay đổi. Phiên bản mới nhất luôn được công bố tại trang này kèm ngày hiệu lực tương ứng.</p>
+          </div>
+        </div>
+
+        <div data-lang="en">
+          <header class="doc-header">
+            <h2 class="doc-title">Privacy Policy</h2>
+            <ul class="doc-meta">
+              <li><strong>Document ID:</strong> <code>MEOU-PP-1.0</code></li>
+              <li><strong>Effective Date:</strong> <span data-field="effectiveDateEn">April 1, 2026</span></li>
+              <li><strong>Version:</strong> <span data-field="version">1.0</span></li>
+            </ul>
+          </header>
+
+          <div class="legal-notice">
+            <strong>Core Commitment:</strong> MeoU Studio operates on the principle of <strong>data minimization</strong>. We process only the information strictly necessary to operate our applications and support users. <strong>MeoU Studio does not sell your personal data to third parties.</strong>
+          </div>
+
+          <div class="doc-body">
+            <h2>1. Scope</h2>
+            <p>This Policy explains how <span data-field="entity">MeoU Studio</span> collects, uses, retains, and safeguards information when you download, install, or use software applications and websites operated by us.</p>
+
+            <h2>2. Categories of Information Processed</h2>
+            <table class="clause-table">
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Description &amp; Processing Scope</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Local Device Data</strong></td>
+                  <td>Files, projects, and preferences created within an application remain stored locally on your device and are not transmitted to MeoU Studio servers unless you explicitly opt into a sync or sharing feature (where offered).</td>
+                </tr>
+                <tr>
+                  <td><strong>Voluntarily Provided Information</strong></td>
+                  <td>Email addresses, support requests, bug reports, or legal correspondence that you directly send to us.</td>
+                </tr>
+                <tr>
+                  <td><strong>Minimal Technical &amp; Diagnostic Data</strong></td>
+                  <td>Application version, operating system version, and crash diagnostics strictly required to diagnose defects and maintain stability (where applicable or enabled by you).</td>
+                </tr>
+                <tr>
+                  <td><strong>Payment Information</strong></td>
+                  <td>Processed directly by third-party app stores or payment processors (such as Apple, Google, or designated billing partners). MeoU Studio does not collect or store full payment card numbers.</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <h2>3. Purposes of Processing</h2>
+            <ul>
+              <li>Deliver, maintain, and ensure reliable operation of core application functionality.</li>
+              <li>Diagnose technical defects, prevent abuse, and maintain system security.</li>
+              <li>Respond to user support inquiries, feedback, and legal notices.</li>
+              <li>Comply with mandatory obligations under applicable law.</li>
+            </ul>
+
+            <h2>4. Third-Party Disclosures</h2>
+            <p>We do not disclose personal information except in the following limited circumstances:</p>
+            <ul>
+              <li><strong>Essential Infrastructure Providers:</strong> Hosting, app distribution, or billing partners strictly as required to deliver the Services under appropriate confidentiality obligations.</li>
+              <li><strong>Legal Compulsion:</strong> Where required to comply with a valid statutory obligation, subpoena, or enforceable court order.</li>
+              <li><strong>With Your Consent:</strong> Where you have expressly instructed or consented to the disclosure.</li>
+            </ul>
+
+            <h2>5. Data Retention and Security</h2>
+            <p>5.1. Personal data (such as support correspondence or legal notices) is retained only for as long as necessary to fulfill its stated purpose or satisfy mandatory legal retention requirements.</p>
+            <p>5.2. We maintain reasonable technical and organizational safeguards designed to protect data against unauthorized access, loss, or disclosure. However, no method of electronic storage or transmission can be guaranteed 100% secure.</p>
+
+            <h2>6. Your Privacy Rights</h2>
+            <p>Depending on applicable data protection laws in your jurisdiction, you may have the right to request access to, correction of, or deletion of your personal data, or to withdraw previously granted consent. Submit requests to <a data-field="email" href="mailto:legal@meoustudio.com">legal@meoustudio.com</a>; we will verify and respond within a reasonable timeframe (within 30 days, or shorter where required by law).</p>
+
+            <h2>7. Children's Privacy</h2>
+            <p>MeoU Studio Services are not intentionally directed to children below the applicable statutory minimum age without verifiable parental or guardian consent. If we become aware that personal data of a child has been inadvertently collected without required consent, we will delete it promptly.</p>
+
+            <h2>8. Policy Revisions</h2>
+            <p>We may update this Policy to reflect product or regulatory changes. The most current version will always be published on this page with its revised Effective Date.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===================== TAB 3: COPYRIGHT & IP ===================== -->
+      <article class="doc-panel" role="tabpanel" id="panel-copyright" aria-labelledby="tab-copyright">
+        <div data-lang="vi">
+          <header class="doc-header">
+            <h2 class="doc-title">Tuyên bố Bản quyền &amp; Sở hữu Trí tuệ</h2>
+            <ul class="doc-meta">
+              <li><strong>Mã văn bản:</strong> <code>MEOU-IP-1.0</code></li>
+              <li><strong>Hiệu lực từ:</strong> <span data-field="effectiveDateVi">01/04/2026</span></li>
+              <li><strong>Phiên bản:</strong> <span data-field="version">1.0</span></li>
+            </ul>
+          </header>
+
+          <div class="legal-notice">
+            <strong>Tuyên bố bản quyền:</strong> &copy; 2026 <span data-field="entity">MeoU Studio</span>. Bảo lưu mọi quyền (All Rights Reserved). Toàn bộ phần mềm, mã nguồn, giao diện và tài sản thương hiệu thuộc quyền sở hữu độc quyền của MeoU Studio hoặc các bên cấp phép hợp pháp.
+          </div>
+
+          <div class="doc-body">
+            <h2>1. Quyền sở hữu bản quyền ứng dụng</h2>
+            <p>Toàn bộ mã nguồn, tệp thực thi đã biên dịch, kiến trúc phần mềm, bố cục giao diện người dùng, đồ họa, biểu tượng, nội dung văn bản, tài liệu kỹ thuật và tài sản số khác được tạo bởi MeoU Studio đều được bảo hộ bởi pháp luật về sở hữu trí tuệ hiện hành và các điều ước quốc tế liên quan (bao gồm Công ước Berne về bảo hộ tác phẩm văn học và nghệ thuật).</p>
+
+            <h2>2. Nhãn hiệu và Nhận diện thương hiệu</h2>
+            <p>2.1. Tên gọi <strong>"MeoU Studio"</strong>, biểu trưng (logo), tên ứng dụng và hệ thống nhận diện hình ảnh đi kèm là tài sản nhận diện thương hiệu của MeoU Studio.</p>
+            <p>2.2. Bạn không được sử dụng tên gọi hoặc biểu trưng của MeoU Studio theo cách gây nhầm lẫn về nguồn gốc, hàm ý được tài trợ, chứng thực hay có quan hệ liên kết chính thức nếu không có sự đồng ý trước bằng văn bản. Việc trích dẫn tên sản phẩm thuần túy nhằm mô tả trung thực, chính xác (nominative reference) vẫn được phép.</p>
+
+            <h2>3. Hành vi xâm phạm bản quyền</h2>
+            <p>Mọi hành vi sao chép, phân phối lại bản cài đặt trên nguồn không chính thức, chỉnh sửa tệp nhị phân, bẻ khóa bản quyền, tái đóng gói dưới tên khác hoặc trích xuất tài sản thiết kế để tái sử dụng trái phép đều cấu thành hành vi xâm phạm quyền sở hữu trí tuệ và có thể bị xử lý theo quy định pháp luật.</p>
+
+            <h2>4. Thành phần mã nguồn mở và Bên thứ ba</h2>
+            <p>4.1. Các ứng dụng của MeoU Studio có thể tích hợp thư viện phần mềm mã nguồn mở hoặc thành phần thuộc quyền sở hữu của bên thứ ba theo các giấy phép tương ứng (ví dụ: MIT, Apache 2.0, BSD).</p>
+            <p>4.2. Thông tin ghi nhận tác giả và văn bản giấy phép của từng thành phần mã nguồn mở được đính kèm trong tài liệu phát hành hoặc mục <em>Giới thiệu / Giấy phép (About / Licenses)</em> của ứng dụng tương ứng. Không có nội dung nào trong tuyên bố này làm hạn chế các quyền bạn được hưởng theo giấy phép mã nguồn mở đó.</p>
+
+            <h2>5. Phản hồi và Đề xuất cải tiến</h2>
+            <p>Nếu bạn tự nguyện gửi góp ý, báo lỗi hoặc đề xuất tính năng cho MeoU Studio, bạn đồng ý rằng chúng tôi có thể sử dụng các ý tưởng đó để cải thiện sản phẩm mà không phát sinh nghĩa vụ chi trả thù lao hay ràng buộc bảo mật, trừ khi có thỏa thuận riêng bằng văn bản.</p>
+
+            <h2>6. Thông báo và Khiếu nại vi phạm bản quyền</h2>
+            <p>Nếu bạn tin rằng bất kỳ nội dung hoặc thành phần nào trong sản phẩm của MeoU Studio xâm phạm quyền bản quyền hợp pháp của bạn, vui lòng gửi thông báo bằng văn bản tới <a data-field="email" href="mailto:legal@meoustudio.com">legal@meoustudio.com</a> kèm các thông tin tối thiểu sau để chúng tôi xác minh và xử lý kịp thời:</p>
+            <ol>
+              <li>Họ tên, tên tổ chức (nếu có) và thông tin liên hệ hợp lệ của chủ sở hữu quyền hoặc người được ủy quyền.</li>
+              <li>Mô tả cụ thể tác phẩm hoặc quyền sở hữu trí tuệ được cho là bị xâm phạm kèm tài liệu chứng minh quyền sở hữu.</li>
+              <li>Tên ứng dụng, phiên bản hoặc đường dẫn chính xác nơi xuất hiện nội dung bị khiếu nại.</li>
+              <li>Cam kết thiện chí rằng việc sử dụng bị khiếu nại không được chủ sở hữu quyền hoặc pháp luật cho phép và các thông tin cung cấp là chính xác.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div data-lang="en">
+          <header class="doc-header">
+            <h2 class="doc-title">Copyright &amp; Intellectual Property Notice</h2>
+            <ul class="doc-meta">
+              <li><strong>Document ID:</strong> <code>MEOU-IP-1.0</code></li>
+              <li><strong>Effective Date:</strong> <span data-field="effectiveDateEn">April 1, 2026</span></li>
+              <li><strong>Version:</strong> <span data-field="version">1.0</span></li>
+            </ul>
+          </header>
+
+          <div class="legal-notice">
+            <strong>Copyright Declaration:</strong> &copy; 2026 <span data-field="entity">MeoU Studio</span>. All Rights Reserved. All software, source code, interfaces, and brand assets are the exclusive property of MeoU Studio or its licensors.
+          </div>
+
+          <div class="doc-body">
+            <h2>1. Ownership of Application Copyright</h2>
+            <p>All source code, compiled binaries, software architecture, user interface layouts, graphics, icons, written text, technical documentation, and other digital assets authored by MeoU Studio are protected under applicable intellectual property laws and international copyright treaties (including the Berne Convention).</p>
+
+            <h2>2. Trademarks and Brand Identity</h2>
+            <p>2.1. The name <strong>"MeoU Studio"</strong>, its logo, application titles, and distinctive visual identifiers are proprietary brand assets of MeoU Studio.</p>
+            <p>2.2. You may not use MeoU Studio's name, logos, or marks in any manner likely to cause confusion, imply sponsorship, endorsement, or official affiliation without prior written consent. Truthful nominative reference solely to identify our products remains permitted.</p>
+
+            <h2>3. Unauthorized Use and Infringement</h2>
+            <p>Unauthorized duplication, redistribution of installers via unofficial channels, binary tampering, license circumvention, rebranding, or extraction of design assets constitutes intellectual property infringement and may result in license revocation and legal remedies under applicable law.</p>
+
+            <h2>4. Open-Source Software and Third-Party Components</h2>
+            <p>4.1. MeoU Studio applications may incorporate open-source software libraries or third-party components governed by their respective licenses (such as MIT, Apache 2.0, or BSD).</p>
+            <p>4.2. Applicable notices, attributions, and license texts are provided within the release documentation or the <em>About / Licenses</em> section of each respective application. Nothing in this Notice restricts rights granted to you under any applicable open-source license.</p>
+
+            <h2>5. Feedback and Suggestions</h2>
+            <p>If you voluntarily submit feedback, bug reports, or feature suggestions to MeoU Studio, you agree that we may incorporate and use such feedback to improve our Services without compensation or confidentiality obligation, unless otherwise agreed in writing.</p>
+
+            <h2>6. Copyright Infringement Reporting</h2>
+            <p>If you believe that any material included in a MeoU Studio product infringes your valid intellectual property rights, please submit a written notice to <a data-field="email" href="mailto:legal@meoustudio.com">legal@meoustudio.com</a> containing the following details so we can review and respond promptly:</p>
+            <ol>
+              <li>Full legal name, organization (if applicable), and valid contact information of the rights holder or authorized representative.</li>
+              <li>Specific identification of the protected work claimed to be infringed, together with reasonable proof of ownership.</li>
+              <li>Exact application name, version, or URL identifying the allegedly infringing material.</li>
+              <li>A good-faith statement that the disputed use is not authorized by the rights holder or the law, and that the information submitted is accurate.</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===================== TAB 4: DISCLAIMER ===================== -->
+      <article class="doc-panel" role="tabpanel" id="panel-disclaimer" aria-labelledby="tab-disclaimer">
+        <div data-lang="vi">
+          <header class="doc-header">
+            <h2 class="doc-title">Tuyên bố Từ chối và Giới hạn Trách nhiệm</h2>
+            <ul class="doc-meta">
+              <li><strong>Mã văn bản:</strong> <code>MEOU-DISC-1.0</code></li>
+              <li><strong>Hiệu lực từ:</strong> <span data-field="effectiveDateVi">01/04/2026</span></li>
+              <li><strong>Phiên bản:</strong> <span data-field="version">1.0</span></li>
+            </ul>
+          </header>
+
+          <div class="legal-notice">
+            <span class="formal-caps">Lưu ý quan trọng:</span> Tuyên bố này xác lập phạm vi miễn trừ bảo đảm và giới hạn trách nhiệm pháp lý áp dụng cho toàn bộ ứng dụng, tài liệu và dịch vụ do MeoU Studio cung cấp, trong giới hạn tối đa mà pháp luật hiện hành cho phép.
+          </div>
+
+          <div class="doc-body">
+            <h2>1. Cung cấp "Nguyên trạng" và "Theo khả năng sẵn có"</h2>
+            <p>1.1. Mọi ứng dụng và dịch vụ của MeoU Studio được cung cấp trên cơ sở <strong>"NGUYÊN TRẠNG" (AS IS)</strong> và <strong>"THEO KHẢ NĂNG SẴN CÓ" (AS AVAILABLE)</strong>, không kèm theo bất kỳ bảo đảm nào dù rõ ràng hay ngầm định.</p>
+            <p>1.2. Trong phạm vi tối đa pháp luật cho phép, MeoU Studio từ chối mọi bảo đảm ngầm định về khả năng thương mại, sự phù hợp cho một mục đích cụ thể, tính liên tục không gián đoạn, không có lỗi kỹ thuật, hoặc khả năng tương thích tuyệt đối với mọi cấu hình phần cứng hay phiên bản hệ điều hành trong tương lai.</p>
+
+            <h2>2. Giới hạn trách nhiệm pháp lý</h2>
+            <p>2.1. Trong phạm vi tối đa được pháp luật hiện hành cho phép, MeoU Studio không chịu trách nhiệm đối với bất kỳ thiệt hại gián tiếp, ngẫu nhiên, đặc biệt, mang tính hệ quả hoặc mang tính trừng phạt nào — bao gồm nhưng không giới hạn ở tổn thất lợi nhuận, gián đoạn kinh doanh, mất mát dữ liệu hoặc thiệt hại uy tín — phát sinh từ việc sử dụng hoặc không thể sử dụng Dịch vụ.</p>
+            <p>2.2. Tổng mức trách nhiệm cộng dồn tối đa của MeoU Studio đối với mọi khiếu nại liên quan đến Dịch vụ (nếu có phát sinh) sẽ không vượt quá tổng số tiền thực tế bạn đã thanh toán trực tiếp cho MeoU Studio cho ứng dụng liên quan trong vòng 12 tháng liền trước thời điểm phát sinh sự kiện gây khiếu nại, hoặc mức tối thiểu bắt buộc theo quy định pháp luật đối với sản phẩm miễn phí.</p>
+            <p>2.3. <strong>Ngoại lệ bắt buộc theo luật định:</strong> Không có quy định nào trong Tuyên bố này nhằm loại trừ hoặc hạn chế trách nhiệm đối với hành vi gian lận, cố ý gây thiệt hại, lỗi cố ý nghiêm trọng hoặc bất kỳ quyền lợi bắt buộc nào của người tiêu dùng mà pháp luật không cho phép miễn trừ.</p>
+
+            <h2>3. Trách nhiệm sao lưu dữ liệu của người dùng</h2>
+            <p>Bạn hoàn toàn chịu trách nhiệm sao lưu định kỳ các tệp tin, dự án và dữ liệu quan trọng trước khi cài đặt, cập nhật hoặc xử lý bằng ứng dụng của chúng tôi, cũng như kiểm tra lại kết quả đầu ra trước khi đưa vào sử dụng trong môi trường sản xuất hoặc mục đích quan trọng.</p>
+
+            <h2>4. Loại trừ môi trường rủi ro cao</h2>
+            <p>Các ứng dụng của MeoU Studio không được thiết kế, kiểm định hay chứng nhận để vận hành trong hệ thống hỗ trợ sự sống, thiết bị y tế, điều khiển hàng không, vận hành hạt nhân, hệ thống ứng cứu khẩn cấp hoặc bất kỳ môi trường đòi hỏi khả năng chịu lỗi tuyệt đối nào mà sự cố phần mềm có thể dẫn đến tử vong, thương tích cơ thể hoặc thiệt hại nghiêm trọng về tài sản hay môi trường.</p>
+
+            <h2>5. Liên kết và Dịch vụ của bên thứ ba</h2>
+            <p>Ứng dụng hoặc trang web có thể tương tác hoặc dẫn liên kết đến hệ điều hành, kho ứng dụng, API hoặc trang web do bên thứ ba vận hành. MeoU Studio không kiểm soát, không bảo chứng và không chịu trách nhiệm về tính khả dụng, độ chính xác, bảo mật hay thay đổi chính sách của các bên thứ ba đó.</p>
+
+            <h2>6. Không phải tư vấn chuyên môn và Sự kiện bất khả kháng</h2>
+            <p>6.1. Không có thông tin, công cụ hay kết quả nào do ứng dụng tạo ra cấu thành tư vấn pháp lý, tài chính, thuế, đầu tư hay y tế chuyên nghiệp.</p>
+            <p>6.2. MeoU Studio được miễn trừ trách nhiệm đối với việc chậm trễ hoặc gián đoạn cung cấp Dịch vụ do các sự kiện bất khả kháng nằm ngoài tầm kiểm soát hợp lý (bao gồm thiên tai, sự cố hạ tầng mạng diện rộng, tấn công mạng quy mô lớn hoặc lệnh hạn chế từ cơ quan có thẩm quyền).</p>
+          </div>
+        </div>
+
+        <div data-lang="en">
+          <header class="doc-header">
+            <h2 class="doc-title">Legal Disclaimer &amp; Limitation of Liability</h2>
+            <ul class="doc-meta">
+              <li><strong>Document ID:</strong> <code>MEOU-DISC-1.0</code></li>
+              <li><strong>Effective Date:</strong> <span data-field="effectiveDateEn">April 1, 2026</span></li>
+              <li><strong>Version:</strong> <span data-field="version">1.0</span></li>
+            </ul>
+          </header>
+
+          <div class="legal-notice">
+            <span class="formal-caps">Important Legal Notice:</span> This Disclaimer establishes warranty exclusions and liability limitations applicable to all software applications, documentation, and services provided by MeoU Studio, to the fullest extent permitted by applicable law.
+          </div>
+
+          <div class="doc-body">
+            <h2>1. "As Is" and "As Available" Basis</h2>
+            <p>1.1. All MeoU Studio applications and services are provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis, without warranties of any kind, whether express, implied, or statutory.</p>
+            <p>1.2. To the fullest extent permitted by law, MeoU Studio disclaims all implied warranties, including warranties of merchantability, fitness for a particular purpose, non-infringement, uninterrupted or error-free operation, and guaranteed compatibility with all hardware configurations or future operating system releases.</p>
+
+            <h2>2. Limitation of Liability</h2>
+            <p>2.1. To the maximum extent permitted by applicable law, MeoU Studio shall not be liable for any indirect, incidental, special, consequential, or punitive damages — including loss of profits, business interruption, loss of data, or reputational harm — arising out of or relating to your use of, or inability to use, the Services.</p>
+            <p>2.2. Where liability cannot be wholly excluded, MeoU Studio's aggregate cumulative liability for all claims relating to the Services shall not exceed the total fees actually paid by you directly to MeoU Studio for the relevant application during the twelve (12) months immediately preceding the event giving rise to the claim, or the minimum amount required by mandatory law for free software.</p>
+            <p>2.3. <strong>Mandatory Statutory Carve-Outs:</strong> Nothing in this Disclaimer excludes or limits liability for fraud, willful misconduct, gross negligence, or any mandatory consumer protection rights that cannot lawfully be excluded or limited under applicable law.</p>
+
+            <h2>3. User Responsibility for Data Backups</h2>
+            <p>You remain solely responsible for maintaining independent backups of important files, projects, and data prior to installing, updating, or processing files with our software, and for independently verifying outputs before relying on them in production or critical workflows.</p>
+
+            <h2>4. High-Risk Activities Exclusion</h2>
+            <p>MeoU Studio applications are not designed, tested, or certified for use in life-support systems, medical devices, aviation or nuclear facility control, emergency response infrastructure, or any fault-intolerant environment where software failure could reasonably result in death, personal injury, or severe physical or environmental damage.</p>
+
+            <h2>5. Third-Party Links and Services</h2>
+            <p>Our applications or websites may reference, link to, or interoperate with third-party operating systems, distribution stores, APIs, or websites. MeoU Studio does not control or endorse third-party services and bears no responsibility for their availability, accuracy, security practices, or policy changes.</p>
+
+            <h2>6. No Professional Advice &amp; Force Majeure</h2>
+            <p>6.1. Nothing provided by or generated through our Services constitutes formal legal, financial, tax, investment, or medical advice.</p>
+            <p>6.2. MeoU Studio shall not be liable for delays or service interruptions caused by force majeure events beyond reasonable control, including natural disasters, widespread telecommunications failures, large-scale cyber incidents, or mandatory governmental orders.</p>
+          </div>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        &copy; 2026 <span data-field="entity">MeoU Studio</span>.
+        <span data-lang="vi">Bảo lưu mọi quyền.</span>
+        <span data-lang="en">All rights reserved.</span>
+      </div>
+      <nav class="footer-links" aria-label="Quick legal links">
+        <a href="#terms"><span data-lang="vi">Điều khoản</span><span data-lang="en">Terms</span></a>
+        <a href="#privacy"><span data-lang="vi">Quyền riêng tư</span><span data-lang="en">Privacy</span></a>
+        <a href="#copyright"><span data-lang="vi">Bản quyền</span><span data-lang="en">Copyright</span></a>
+        <a href="#disclaimer"><span data-lang="vi">Từ chối trách nhiệm</span><span data-lang="en">Disclaimer</span></a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // shortcut: single-file hash tabs keep zero build step; split into /terms.html /privacy.html if an app store bot rejects hash URLs.
+    // Edit these values once to update contact and legal metadata across both languages.
+    const LEGAL_META = {
+      entity: "MeoU Studio",
+      email: "legal@meoustudio.com",
+      address: "QTSC Building 1, QTSC, Trung My Tay Ward, Ho Chi Minh City, Vietnam",
+      jurisdictionVi: "pháp luật nước Cộng hòa Xã hội Chủ nghĩa Việt Nam",
+      jurisdictionEn: "the laws of the Socialist Republic of Vietnam",
+      effectiveDateVi: "01/04/2026",
+      effectiveDateEn: "April 1, 2026",
+      version: "1.0"
+    };
+
+    const VALID_TABS = ["terms", "privacy", "copyright", "disclaimer"];
+    const TITLES = {
+      vi: "MeoU Studio — Trung tâm Pháp lý",
+      en: "MeoU Studio — Legal Center"
+    };
+    const STORAGE_KEY = "meou-legal-lang";
+
+    const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+    const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+    const langBtns = Array.from(document.querySelectorAll("[data-set-lang]"));
+
+    function hydrateMeta() {
+      document.querySelectorAll("[data-field]").forEach((el) => {
+        const key = el.getAttribute("data-field");
+        if (!(key in LEGAL_META)) return;
+        el.textContent = LEGAL_META[key];
+        if (key === "email" && el.tagName === "A") {
+          el.setAttribute("href", "mailto:" + LEGAL_META.email);
+        }
+      });
+    }
+
+    function normalizeTab(raw) {
+      const id = String(raw || "").replace(/^#/, "").trim().toLowerCase();
+      return VALID_TABS.includes(id) ? id : "terms";
+    }
+
+    function activateTab(tabId, updateHistory, scrollIfBelow) {
+      const active = normalizeTab(tabId);
+      tabs.forEach((btn) => {
+        const isCurrent = btn.dataset.tab === active;
+        btn.setAttribute("aria-selected", String(isCurrent));
+        btn.tabIndex = isCurrent ? 0 : -1;
+      });
+      panels.forEach((panel) => {
+        panel.hidden = panel.id !== "panel-" + active;
+      });
+      if (updateHistory && location.hash !== "#" + active) {
+        try {
+          history.pushState(null, "", "#" + active);
+        } catch {
+          location.hash = active;
+        }
+      }
+      if (scrollIfBelow) {
+        const mainTop = document.getElementById("main-content").offsetTop;
+        if (window.scrollY > mainTop) window.scrollTo(0, mainTop);
+      }
+    }
+
+    function setLanguage(lang, persist) {
+      const next = lang === "vi" ? "vi" : "en";
+      document.documentElement.lang = next;
+      document.title = TITLES[next];
+      langBtns.forEach((btn) => {
+        btn.setAttribute("aria-pressed", String(btn.dataset.setLang === next));
+      });
+      const langGroup = document.querySelector(".lang-group");
+      if (langGroup) langGroup.setAttribute("aria-label", next === "en" ? "Language selector" : "Chọn ngôn ngữ");
+      const footerNav = document.querySelector(".footer-links");
+      if (footerNav) footerNav.setAttribute("aria-label", next === "en" ? "Quick legal links" : "Liên kết nhanh pháp lý");
+      if (persist) {
+        try {
+          localStorage.setItem(STORAGE_KEY, next);
+        } catch {
+          // Ignore storage errors in private or restricted file:// contexts.
+        }
+      }
+    }
+
+    function initialLanguage() {
+      const param = new URLSearchParams(location.search).get("lang");
+      if (param === "vi" || param === "en") return param;
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved === "vi" || saved === "en") return saved;
+      } catch {
+        // Ignore storage errors.
+      }
+      return "en";
+    }
+
+    tabs.forEach((btn, idx) => {
+      btn.addEventListener("click", () => activateTab(btn.dataset.tab, true, true));
+      btn.addEventListener("keydown", (e) => {
+        let targetIdx = null;
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") targetIdx = (idx + 1) % tabs.length;
+        else if (e.key === "ArrowLeft" || e.key === "ArrowUp") targetIdx = (idx - 1 + tabs.length) % tabs.length;
+        else if (e.key === "Home") targetIdx = 0;
+        else if (e.key === "End") targetIdx = tabs.length - 1;
+        if (targetIdx === null) return;
+        e.preventDefault();
+        tabs[targetIdx].focus();
+        activateTab(tabs[targetIdx].dataset.tab, true, false);
+      });
+    });
+
+    langBtns.forEach((btn) => {
+      btn.addEventListener("click", () => setLanguage(btn.dataset.setLang, true));
+    });
+
+    document.getElementById("print-btn").addEventListener("click", () => window.print());
+    window.addEventListener("hashchange", () => activateTab(location.hash, false, true));
+
+    hydrateMeta();
+    setLanguage(initialLanguage(), false);
+    activateTab(location.hash, false, false);
+  </script>
+</body>
+</html>
